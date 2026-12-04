@@ -1,0 +1,31 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "tanship-template-1",
+  "compatibility_date": "2026-07-16",
+  "compatibility_flags": [
+    "nodejs_compat",
+    "nodejs_compat_populate_process_env"
+  ],
+  "main": "./src/server.ts",
+  "workers_dev": false,
+  "routes": [
+    {
+      "pattern": "tanship.app",
+      "custom_domain": true
+    }
+  ],
+  "assets": {
+    "binding": "ASSETS"
+  },
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    "NODE_ENV": "production",
+    "VITE_BASE_URL": "https://tanship.app",
+    "VITE_GA_MEASUREMENT_ID": "G-3GMKYCHVXC",
+    "VITE_CLARITY_PROJECT_ID": "xubbc9ib5t",
+    "VITE_ENABLE_TWITTER_TESTIMONIALS": "false",
+    "VITE_TESTIMONIAL_TWEET_IDS": "2059633667815997696,2074694028248138216,2034714911230607586,1916912033280262458,1728178632508780919,2053467594942808345,2074505535575974287,2074509503517900866,2074942192003731731,2075004775436005687"
+  }
+}

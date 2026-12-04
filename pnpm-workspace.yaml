@@ -1,0 +1,12 @@
+packages:
+  - '.'
+
+allowBuilds:
+  better-sqlite3: true
+  esbuild: true
+  lightningcss: true
+  sharp: true
+  workerd: true
+overrides:
+  shadcn>zod: 3.25.76
+  style-to-js: ^1.1.16
